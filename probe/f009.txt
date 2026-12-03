@@ -1,0 +1,3 @@
+nxc-307eee54
+
+measurement fixture
